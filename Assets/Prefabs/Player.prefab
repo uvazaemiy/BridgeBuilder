@@ -48,7 +48,7 @@ GameObject:
   - component: {fileID: 8064643154905907658}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -83,6 +83,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BlockStack
   stackPoint: {fileID: 2280858094186763855}
   blockHeight: 0.2
+  blocks: []
 --- !u!114 &1699161978926732087
 MonoBehaviour:
   m_ObjectHideFlags: 0

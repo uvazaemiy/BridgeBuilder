@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Collactable
+  - Build Zone
   layers:
   - Default
   - TransparentFX
